@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://dfuu-nu.vercel.app/sitemap.xml
